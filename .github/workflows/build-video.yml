@@ -20,6 +20,21 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Check all five videos
+        id: videos
+        run: |
+          count=0
+          for i in 1 2 3 4 5; do
+            if [ -f "assets/scenes/scene${i}.mp4" ]; then
+              count=$((count + 1))
+            fi
+          done
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          if [ "$count" -ne 5 ]; then
+            echo "Waiting for all five Flow videos."
+            exit 1
+          fi
+
       - name: Install FFmpeg
         run: |
           sudo apt-get update
@@ -31,8 +46,7 @@ jobs:
           python-version: '3.11'
 
       - name: Build final video
-        run: |
-          python scripts/build_video.py
+        run: python scripts/build_video.py
 
       - name: Upload final MP4
         uses: actions/upload-artifact@v4
