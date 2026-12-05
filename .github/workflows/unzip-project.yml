@@ -1,0 +1,72 @@
+
+name: Extract AI Story Factory ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get repository files
+        uses: actions/checkout@v4
+
+      - name: Extract project ZIP
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile
+          import shutil
+          import tempfile
+
+          archives = list(Path(".").glob("*.zip"))
+
+          if not archives:
+              raise SystemExit("ERROR: No ZIP file found in repository.")
+
+          if len(archives) > 1:
+              raise SystemExit("ERROR: More than one ZIP file found.")
+
+          archive = archives[0]
+          temp = Path(tempfile.mkdtemp())
+
+          with zipfile.ZipFile(archive, "r") as z:
+              for item in z.infolist():
+                  name = item.filename
+                  if name.startswith("/") or ".." in Path(name).parts:
+                      raise SystemExit("Unsafe ZIP path detected.")
+              z.extractall(temp)
+
+          entries = list(temp.iterdir())
+
+          if len(entries) == 1 and entries[0].is_dir():
+              source = entries[0]
+          else:
+              source = temp
+
+          for item in source.iterdir():
+              if item.name == "__MACOSX":
+                  continue
+              destination = Path(".") / item.name
+              if item.is_dir():
+                  shutil.copytree(item, destination, dirs_exist_ok=True)
+              else:
+                  shutil.copy2(item, destination)
+
+          archive.unlink()
+          print("Project extracted successfully.")
+          PY
+
+      - name: Save extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Extract AI STORY FACTORY project"
+            git push
+          fi
