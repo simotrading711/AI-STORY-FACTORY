@@ -1,52 +1,66 @@
 {
-  "title": "الرسالة الأخيرة",
-  "hook": "شحال من مرة ضيعنا الوقت وما عرفنا قيمة الغاليين حتى غابوا؟",
-  "voiceover": "الزمان كيدور والشهور كتجري، وسي عبد الله بقا بوحده فهذيك الدار القديمة. كل نهار كيمسح الغبرة على واحد الطبلة فين كان كيقعد ولده الوحيد، كريم، قبل ما يسافر ويلهيه الوقت. اليوم وصلات برقية، خبر صعيب بلا رجعة، وبقات غير الذكريات. شحال قاسية الفراق بلا وداع.",
-  "scenes": [
+  "title": "ريح العيد",
+  "description": "قصة مؤثرة على أب مغربي غريب عن وطنه يصنع مفاجأة لابنته بعيد الأضحى",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
     {
-      "number": 1,
-      "duration_seconds": 10,
-      "visual_prompt": "Cinematic vertical 9:16 shot of an elderly Moroccan man, Si Abdellah, in his 60s with gray hair and a worn face, sitting alone in a dimly lit traditional living room in Fes. He is wearing a dark brown jellaba and a beige fez. Warm, melancholic lighting from a small window. Moody atmosphere, photorealistic, 8k.",
-      "dialogue": "الوقت كيجري يا ولد العبد... والدار ولات كبیرة عليا."
+      "name": "المهدي",
+      "appearance": "A 50-year-old Moroccan man with weathered warm skin, kind expressive brown eyes, short greying hair, and a neatly trimmed salt-and-pepper beard.",
+      "clothing": "A worn brown leather jacket over a simple grey wool sweater and dark denim jeans."
     },
     {
-      "number": 2,
-      "duration_seconds": 10,
-      "visual_prompt": "Cinematic vertical 9:16 close-up shot of Si Abdellah's weathered hands wearing the same dark brown jellaba, carefully holding an old, faded photograph of a young man. Soft golden hour light filtering through the window, emphasizing dust motes in the air. Emotional depth, 8k.",
-      "dialogue": "فينك أ كريم؟ شحال هذي ما سمعت ضحكتك فهذ البيت."
-    },
-    {
-      "number": 3,
-      "duration_seconds": 10,
-      "visual_prompt": "Cinematic vertical 9:16 medium shot of Si Abdellah walking slowly across the traditional Moroccan salon, wearing the brown jellaba and beige fez, passing by an empty wooden chair. Cinematic shadows, melancholic mood, highly detailed.",
-      "dialogue": "كنقول غير غدا يرجع، وغدا يضرب الباب..."
-    },
-    {
-      "number": 4,
-      "duration_seconds": 10,
-      "visual_prompt": "Cinematic vertical 9:16 close-up shot of Si Abdellah's face, same character consistency with gray hair and beard, looking out the wooden window with teary eyes. Soft blue and warm interior lighting contrast. Emotional and dramatic.",
-      "dialogue": "ولكن السكتة طالت بزاف، والقلب مبقا كيهز."
-    },
-    {
-      "number": 5,
-      "duration_seconds": 10,
-      "visual_prompt": "Cinematic vertical 9:16 shot of Si Abdellah holding a closed envelope on a small vintage Moroccan table. The brown jellaba sleeve is visible. Dim atmospheric lighting, shallow depth of field, focused on the letter.",
-      "dialogue": "جات البرقية اليوم... وقالت لي بلي السفر كان طويل بزاف ومافيهش رجعة."
-    },
-    {
-      "number": 6,
-      "duration_seconds": 10,
-      "visual_prompt": "Cinematic vertical 9:16 wide shot of the elderly man Si Abdellah sitting back down in his chair, head slightly bowed, silhouette against the fading window light. Same room, same clothes. Poignant and touching ending, 8k.",
-      "dialogue": "تهلا فواليدي حتى نتلاقاو... الله يرحمك يا كريم."
+      "name": "كنزة",
+      "appearance": "A 10-year-old Moroccan girl with large expressive brown eyes, long dark curly hair tied in a messy ponytail, and a bright, innocent smile.",
+      "clothing": "A mustard yellow knit cardigan over a white cotton shirt and a simple blue skirt."
     }
   ],
-  "caption": "قصة قصيرة خيالية عن الفراق وشوق الأب لولده. شحال صعيب الغياب بلا وداع.",
-  "hashtags": [
-    "#قصص_قصيرة",
-    "#دراما",
-    "#المغرب",
-    "#قصر",
-    "#عبرة"
-  ],
-  "continuity_notes": "البطل هو سي عبد الله، رجل في عقدﻩ السادس، شعره رمادي ولحية خفيفة، يرتدي جلابة مغربية تقليدية بنية اللون وطربوشا أحمر وبيج. المكان هو صالون مغربي تقليدي قديم بمدينة فاس بإضاءة خافتة ودافئة تعكس الحزن والوحدة."
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "المهدي واقف بوحدو قدام باب قديم في مدينة مغربية عتيقة، هاز صاك كبير وفيه حزن فعيونو كيتسنى شي حد يحل ليه.",
+      "visual_prompt": "Vertical 9:16 cinematic shot, a 50-year-old Moroccan man with grey hair and beard standing alone in front of an old weathered wooden Moroccan door at dusk, holding a heavy travel bag, warm amber street lighting, highly detailed skin texture, emotional realistic style, 720p.",
+      "camera_movement": "Slow cinematic push-in toward the man's emotional face.",
+      "dialogue": "يا ربي الحبيب، تكون هذه هي اللحظة اللي تسنيتها شحال.",
+      "sound_effects": "Faint distant sound of the Moroccan call to prayer, gentle evening wind blowing."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "الباب كيتفتح بشوية، وكتخرج ابنتو الصغيورة كنشوف فيها الفرحة والدهشة مخلطين.",
+      "visual_prompt": "Vertical 9:16 cinematic shot, the old wooden door slowly opens revealing a 10-year-old Moroccan girl with curly hair and a mustard yellow cardigan, her eyes widening in pure shock and joy, soft warm indoor lighting spilling onto the street, realistic emotional atmosphere, 720p.",
+      "camera_movement": "Smooth pan from the opening door to the little girl's surprised face.",
+      "dialogue": "بابا جيتي؟! والله الا جيتي!",
+      "sound_effects": "Creaking old wooden door opening, sharp intake of breath."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيطيح على ركابيه وكيحل يديه، وكنزة كترمي راسها فيحضنو بالبكية والفرحة.",
+      "visual_prompt": "Vertical 9:16 cinematic close-up shot, a middle-aged Moroccan man kneeling down with open arms as his 10-year-old daughter with curly hair hugs him tightly, tears of joy in their eyes, warm cozy evening lighting, highly detailed emotional expression, 720p.",
+      "camera_movement": "Handheld slight orbiting movement around the hugging father and daughter.",
+      "dialogue": "سمحي ليا ابنتي الغالية، الغربة كانت قاصحة ولكن راني جيت نديرو العيد مجموعين.",
+      "sound_effects": "Muffled joyful crying, warm embraces rustling fabric."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "داخل الدار البسيطة، المهدي كيخرج هدية صغيرة من صاكو وكيطرديها لبنته.",
+      "visual_prompt": "Vertical 9:16 cinematic medium shot, inside a warmly lit traditional Moroccan living room, the Moroccan man handing a small wrapped gift to his smiling daughter with curly hair sitting on a traditional Moroccan couch, rugs and cushions in the background, 720p.",
+      "camera_movement": "Static framing with a subtle slow zoom in on the gift exchange.",
+      "dialogue": "هذه لالة العروسة، هديتك ديال العيد باش ديما تبقاي عاقلة عليا.",
+      "sound_effects": "Soft rustling of gift wrapping paper, gentle indoor ambiance."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "الأب وابنته جالسين جنب بعضياتهم كيبتسمو للكاميرا، مع رسالة مؤثرة أن العائلة هي أغلى ما كاين.",
+      "visual_prompt": "Vertical 9:16 cinematic wide shot, the Moroccan father and his daughter sitting closely together on a Moroccan salon couch, both smiling warmly toward the camera under soft amber lamplight, deeply emotional and heartwarming atmosphere, 720p.",
+      "camera_movement": "Gentle pull-back shot ending in a warm stable frame.",
+      "dialogue": "الحياة بلا بينا خاوية، والعيد ما كيكون عيد حتى كيكملوا لحباب.",
+      "sound_effects": "Soft heartwarming traditional Moroccan oud instrumental fading out."
+    }
+  ]
 }
