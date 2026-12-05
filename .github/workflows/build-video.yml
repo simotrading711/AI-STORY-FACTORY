@@ -1,0 +1,43 @@
+
+name: Build AI Story Video
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'assets/scenes/*.mp4'
+      - 'scripts/build_video.py'
+      - '.github/workflows/build-video.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Build final video
+        run: |
+          python scripts/build_video.py
+
+      - name: Upload final MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: AI-STORY-FACTORY-VIDEO
+          path: output/final-video.mp4
+          if-no-files-found: error
+          retention-days: 7
