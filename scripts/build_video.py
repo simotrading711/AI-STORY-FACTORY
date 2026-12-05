@@ -14,9 +14,6 @@ DURATION = 10
 WIDTH = 720
 HEIGHT = 1280
 
-os.makedirs(TEMP_DIR, exist_ok=True)
-os.makedirs(OUTPUT_DIR, exist_ok=True)
-
 
 def run(command):
     subprocess.run(command, check=True)
@@ -34,11 +31,13 @@ def has_audio(path):
         text=True,
         check=True
     )
-    data = json.loads(result.stdout)
-    return bool(data.get("streams"))
+    return bool(json.loads(result.stdout).get("streams"))
 
 
 def main():
+    os.makedirs(TEMP_DIR, exist_ok=True)
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+
     normalized = []
 
     for number in range(1, SCENE_COUNT + 1):
@@ -46,7 +45,7 @@ def main():
             SCENES_DIR, f"scene{number}.mp4"
         )
 
-        if not os.path.exists(source):
+        if not os.path.isfile(source):
             raise FileNotFoundError(
                 f"Missing video: {source}"
             )
@@ -63,13 +62,14 @@ def main():
         )
 
         command = [
-            "ffmpeg", "-y", "-i", source,
+            "ffmpeg", "-y",
+            "-i", source,
             "-t", str(DURATION),
             "-vf", video_filter,
             "-c:v", "libx264",
             "-preset", "veryfast",
             "-crf", "23",
-            "-r", "30",
+            "-r", "30"
         ]
 
         if has_audio(source):
@@ -78,23 +78,25 @@ def main():
                 "-c:a", "aac",
                 "-b:a", "128k",
                 "-ar", "44100",
-                "-ac", "2",
+                "-ac", "2"
             ]
         else:
             command += [
                 "-f", "lavfi",
-                "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+                "-i",
+                "anullsrc=channel_layout=stereo:sample_rate=44100",
                 "-map", "0:v:0",
                 "-map", "1:a:0",
                 "-c:a", "aac",
                 "-b:a", "128k",
                 "-ar", "44100",
                 "-ac", "2",
-                "-shortest",
+                "-shortest"
             ]
 
-        command += [target]
-        print(f"Preparing scene {number}...")
+        command.append(target)
+
+        print(f"Preparing scene {number}/5...")
         run(command)
         normalized.append(target)
 
@@ -102,9 +104,11 @@ def main():
 
     with open(list_file, "w", encoding="utf-8") as file:
         for video in normalized:
-            file.write(f"file '{os.path.abspath(video)}'\n")
+            file.write(
+                f"file '{os.path.abspath(video)}'\n"
+            )
 
-    print("Joining all five scenes...")
+    print("Joining five scenes...")
 
     run([
         "ffmpeg", "-y",
@@ -116,13 +120,12 @@ def main():
         OUTPUT_FILE
     ])
 
-    print("SUCCESS!")
-    print(f"Final video: {OUTPUT_FILE}")
+    print("SUCCESS:", OUTPUT_FILE)
 
 
 if __name__ == "__main__":
     try:
         main()
     except Exception as error:
-        print(f"BUILD FAILED: {error}")
+        print("BUILD FAILED:", error)
         sys.exit(1)
