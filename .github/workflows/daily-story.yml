@@ -1,0 +1,38 @@
+name: Daily Story Draft
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate Moroccan Darija story package
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/generate_story.py
+
+      - name: Commit generated story
+        run: |
+          git config user.name "AI Story Factory"
+          git config user.email "actions@users.noreply.github.com"
+          git add output/
+          if ! git diff --cached --quiet; then
+            git commit -m "Add daily story package"
+            git push
+          else
+            echo "No output changes to commit."
+          fi
