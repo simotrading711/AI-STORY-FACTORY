@@ -1,0 +1,52 @@
+{
+  "title": "الرسالة الأخيرة",
+  "hook": "شحال من مرة ضيعنا الوقت وما عرفنا قيمة الغاليين حتى غابوا؟",
+  "voiceover": "الزمان كيدور والشهور كتجري، وسي عبد الله بقا بوحده فهذيك الدار القديمة. كل نهار كيمسح الغبرة على واحد الطبلة فين كان كيقعد ولده الوحيد، كريم، قبل ما يسافر ويلهيه الوقت. اليوم وصلات برقية، خبر صعيب بلا رجعة، وبقات غير الذكريات. شحال قاسية الفراق بلا وداع.",
+  "scenes": [
+    {
+      "number": 1,
+      "duration_seconds": 10,
+      "visual_prompt": "Cinematic vertical 9:16 shot of an elderly Moroccan man, Si Abdellah, in his 60s with gray hair and a worn face, sitting alone in a dimly lit traditional living room in Fes. He is wearing a dark brown jellaba and a beige fez. Warm, melancholic lighting from a small window. Moody atmosphere, photorealistic, 8k.",
+      "dialogue": "الوقت كيجري يا ولد العبد... والدار ولات كبیرة عليا."
+    },
+    {
+      "number": 2,
+      "duration_seconds": 10,
+      "visual_prompt": "Cinematic vertical 9:16 close-up shot of Si Abdellah's weathered hands wearing the same dark brown jellaba, carefully holding an old, faded photograph of a young man. Soft golden hour light filtering through the window, emphasizing dust motes in the air. Emotional depth, 8k.",
+      "dialogue": "فينك أ كريم؟ شحال هذي ما سمعت ضحكتك فهذ البيت."
+    },
+    {
+      "number": 3,
+      "duration_seconds": 10,
+      "visual_prompt": "Cinematic vertical 9:16 medium shot of Si Abdellah walking slowly across the traditional Moroccan salon, wearing the brown jellaba and beige fez, passing by an empty wooden chair. Cinematic shadows, melancholic mood, highly detailed.",
+      "dialogue": "كنقول غير غدا يرجع، وغدا يضرب الباب..."
+    },
+    {
+      "number": 4,
+      "duration_seconds": 10,
+      "visual_prompt": "Cinematic vertical 9:16 close-up shot of Si Abdellah's face, same character consistency with gray hair and beard, looking out the wooden window with teary eyes. Soft blue and warm interior lighting contrast. Emotional and dramatic.",
+      "dialogue": "ولكن السكتة طالت بزاف، والقلب مبقا كيهز."
+    },
+    {
+      "number": 5,
+      "duration_seconds": 10,
+      "visual_prompt": "Cinematic vertical 9:16 shot of Si Abdellah holding a closed envelope on a small vintage Moroccan table. The brown jellaba sleeve is visible. Dim atmospheric lighting, shallow depth of field, focused on the letter.",
+      "dialogue": "جات البرقية اليوم... وقالت لي بلي السفر كان طويل بزاف ومافيهش رجعة."
+    },
+    {
+      "number": 6,
+      "duration_seconds": 10,
+      "visual_prompt": "Cinematic vertical 9:16 wide shot of the elderly man Si Abdellah sitting back down in his chair, head slightly bowed, silhouette against the fading window light. Same room, same clothes. Poignant and touching ending, 8k.",
+      "dialogue": "تهلا فواليدي حتى نتلاقاو... الله يرحمك يا كريم."
+    }
+  ],
+  "caption": "قصة قصيرة خيالية عن الفراق وشوق الأب لولده. شحال صعيب الغياب بلا وداع.",
+  "hashtags": [
+    "#قصص_قصيرة",
+    "#دراما",
+    "#المغرب",
+    "#قصر",
+    "#عبرة"
+  ],
+  "continuity_notes": "البطل هو سي عبد الله، رجل في عقدﻩ السادس، شعره رمادي ولحية خفيفة، يرتدي جلابة مغربية تقليدية بنية اللون وطربوشا أحمر وبيج. المكان هو صالون مغربي تقليدي قديم بمدينة فاس بإضاءة خافتة ودافئة تعكس الحزن والوحدة."
+}
