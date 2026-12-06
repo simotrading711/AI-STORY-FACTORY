@@ -1,0 +1,69 @@
+{
+  "title": "ريح الوفاء",
+  "description": "قصة مؤثرة عن ابنة تجمعها لحظة وفاء أخير مع أبيها المسن في مدينة فاس العتيقة.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "ياسين",
+      "appearance": "A 65-year-old Moroccan man with deep wrinkles, warm tired brown eyes, short gray hair, and a neatly trimmed gray beard.",
+      "clothing": "A traditional cream-colored wool Jellaba over a simple gray shirt and a white traditional Keffiyeh scarf around his neck."
+    },
+    {
+      "name": "فاطمة",
+      "appearance": "A 30-year-old Moroccan woman with expressive brown eyes, long dark wavy hair tied in a loose low ponytail, and a warm compassionate smile.",
+      "clothing": "An emerald green Kaftan with delicate silver embroidery along the neckline and sleeves."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "فاطمة كتفاجئ الأب ديالها ياسين وهو جالس في الدار العتيقة بفاس، وكتحط يدها على كتفو ببح بحنان كبير.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of a 30-year-old Moroccan woman with long wavy hair in an emerald green Kaftan gently placing her hand on the shoulder of a 65-year-old Moroccan man with gray hair and beard wearing a cream Jellaba. They are in a traditional Moroccan living room with mosaic tile walls and warm golden hour sunlight filtering through intricately carved wooden windows. Photorealistic, 720p, emotional depth of field.",
+      "camera_movement": "Slow cinematic push-in toward the characters' faces, capturing the emotional surprise and warmth.",
+      "dialogue": "فاطمة: بابا، واش باقي عاقل على ديك البلاصة لي كنا كنمشيو ليها شحال هادي؟",
+      "sound_effects": "Soft gentle wind blowing through the old house, faint distant sounds of Fes medina streets."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "ياسين كيسترجع صباغتو وكيدور وجهو عند بنتو بابتسامة دافئة ودمعة لمعت في عينيه.",
+      "visual_prompt": "Close up vertical 9:16 shot of the 65-year-old Moroccan man with a gray beard and cream Jellaba turning his head slowly to look at his daughter with teary, nostalgic eyes. Warm indoor lighting highlighting the wrinkles of his face and his gentle smile. Highly detailed skin texture, cinematic 720p.",
+      "camera_movement": "Very slow pan from his hands holding a wooden prayer bead to his expressive eyes.",
+      "dialogue": "ياسين: كيفاش بغيتيني ننسى يا بنتي، وهذيك البلاصة هي أول ضحكة جمعتني بمك الله يرحمها.",
+      "sound_effects": "Subtle emotional violin chords fading in, sound of wooden prayer beads clicking gently."
+    },
+    {
+      "scene_number5": {
+        "note": "internal index fix"
+      },
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "فاطمة كتجلس حداه فوق السديم البلدي وكتمسك ليه يديه بجوج في جو مليان حب وامتنان.",
+      "visual_prompt": "Medium vertical 9:16 shot of the 30-year-old Moroccan woman in her emerald green Kaftan sitting right next to the 65-year-old man in his cream Jellaba on a traditional Moroccan sofa. She is holding both of his wrinkled hands tightly with deep affection. Warm ambient light, authentic Moroccan decor, photorealistic 720p.",
+      "camera_movement": "Gentle orbit around the seated father and daughter, maintaining emotional intimacy.",
+      "dialogue": "فاطمة: إوا اليوم أنا جيت باش نمشيو ليها بجوج، ونتفكروا أحلى أيام عشناها مع بعضياتنا.",
+      "sound_effects": "Warm acoustic guitar melody blending with the ambient room tone."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "ياسين كيبتسم بعمق وكيوجه عينيه نحو السماء بتأثر كبير، وهو فخور بالبنت لي رباها.",
+      "visual_prompt": "Cinematic vertical 9:16 portrait shot of the 65-year-old Moroccan man looking slightly upward with a profound, peaceful smile on his face, a single tear rolling down his cheek. The 30-year-old woman in her emerald green Kaftan is blurred softly in the foreground, looking at him lovingly. Golden hour sunlight catching his gray hair, 720p.",
+      "camera_movement": "Slow upward tilt from his hands to his face, capturing the peak emotional moment.",
+      "dialogue": "ياسين: الحمد لله لي عطاني بنت بحالك، صاینة الوعر والخير.",
+      "sound_effects": "Gentle rustling of clothing, soft emotional strings swelling slightly."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "الأب وبنتو كينوضو بجوج باش يمشيو، وكيتبادلوا نظرة حب وامتنان أبدية قبل ما يخرجو من الباب العتيق.",
+      "visual_prompt": "Wide vertical 9:16 shot of the 65-year-old man in a cream Jellaba and the 30-year-old woman in an emerald green Kaftan walking arm in arm toward a large carved wooden Moroccan doorway opening into a sunlit courtyard. Beautiful interplay of light and shadow, authentic traditional architecture, cinematic 720p ending frame.",
+      "camera_movement": "Slow tracking shot from behind as they walk away together hand in hand.",
+      "dialogue": "فاطمة: يلا بينا يا بابا، الدنيا ما تسوى والو بلا بيك.",
+      "sound_effects": "Footsteps echoing softly on old tiles, fading out with a warm lingering musical note."
+    }
+  ]
+}
