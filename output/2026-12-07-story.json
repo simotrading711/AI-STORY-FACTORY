@@ -1,0 +1,66 @@
+{
+  "title": "دمعة على عتبة الدار",
+  "description": "قصة مؤثرة على أم مغربية تنتظر ولدها الوحيد ليجي من الغربة، وكيف كتلقاه بلحظة كلها دموع وفرحة.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "حليمة",
+      "appearance": "An elderly Moroccan woman in her late 60s, warm wrinkled face with gentle expressive brown eyes, short grey hair peeking from a traditional white scarf, emotional and loving expression.",
+      "clothing": "A traditional Moroccan handmade beige and white embroidered kaftan with a simple yellow cotton scarf draped over her shoulders."
+    },
+    {
+      "name": "مهدي",
+      "appearance": "A young Moroccan man in his late 20s, short black curly hair, trimmed beard, tired yet joyful eyes, carrying the weight of years away from home.",
+      "clothing": "A worn navy blue winter coat over a grey hoodie, carrying a black leather travel backpack."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "حليمة جالسة بوحدها في الدار العتيقة بفاس، كتشوف في صورة ولدها وهي كاتبكي بشوق كبير.",
+      "visual_prompt": "Vertical 9:16 cinematic shot of an elderly Moroccan woman sitting on an old wooden chair inside a traditional Moroccan living room with zellige tiles. She is holding an old framed photo, a tear rolling down her cheek. Soft warm sunlight coming through a wrought iron window. Photorealistic, 720p, emotional depth of field.",
+      "camera_movement": "Slow cinematic push-in toward the woman's tearful eyes.",
+      "dialogue": "فينك أولدي مهدي؟ طولتي عليا بزاف.. قلبي حرقني عليك.",
+      "sound_effects": "Faint sound of wind blowing outside and distant street murmurs in an old medina."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "صوت الباب كيضرب، وحليمة كتقفز بالزربة وقلبها كيضرب بالفرحة والأمل.",
+      "visual_prompt": "Vertical 9:16 cinematic shot, the elderly woman abruptly standing up from her chair, dropping a traditional Moroccan tea glass that shatters softly on the tiled floor. Wide-eyed shock turning into pure hope. Photorealistic, dramatic warm lighting, 720p.",
+      "camera_movement": "Handheld slight shake to reflect sudden surprise and tension.",
+      "dialogue": "يكون غير هو.. يا ربي يكون ولدي الغالي!",
+      "sound_effects": "Sudden loud knocking on a wooden door, followed by the sound of a glass shattering."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "حليمة كتحل الباب بيديها لي كيرجفوا، وكتشوف مهدي واقف قدامها بالباليزا.",
+      "visual_prompt": "Vertical 9:16 cinematic shot from inside the doorway looking out. An elderly Moroccan woman opening an old wooden Moroccan door. Standing outside is a young man in his late 20s with a backpack, smiling through tears. Golden hour sunlight framing them. Photorealistic, 720p.",
+      "camera_movement": "Slow tracking shot pushing forward as the door opens wide.",
+      "dialogue": "ولدي!.. مهدي كبدة ربي!",
+      "sound_effects": "Creaking old wooden door opening, followed by a sharp intake of breath."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "عناق طويل ومؤثر بين الأم وولدها قدام الباب، والدموع نازلة من عيونهم بجوج.",
+      "visual_prompt": "Vertical 9:16 cinematic close-up shot of the elderly mother tightly hugging her son, burying her face in his chest. The son's eyes closed tightly as he cries softly, resting his chin on her head. Warm emotional lighting, shallow depth of field, photorealistic, 720p.",
+      "camera_movement": "Slow 360-degree gentle orbital rotation around the hugging figures.",
+      "dialogue": "سمح لي يا الواليدة غيبت عليك بزاف، راني جيت وما بقيتش مفارقكم.",
+      "sound_effects": "Soft muffled crying, heavy emotional breathing, background birds chirping."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "داخلين للدار ضاحكين ودموعهم في عيونهم، والرسالة كتبان بأن حضن الأم هو الوطن الحقيقي.",
+      "visual_prompt": "Vertical 9:16 cinematic medium shot of the mother and son walking hand in hand into the warmly lit traditional living room, smiling together. Text overlay fading in subtly at the bottom. Photorealistic, beautiful warm tones, 720p.",
+      "camera_movement": "Smooth crane shot pulling back as they enter the house together.",
+      "dialogue": "مرحبًا بك في دارك ولدي.. حضن الأم هو الوطن لي ما يتنساش.",
+      "sound_effects": "Soft heartwarming traditional Moroccan oud background music starting gently."
+    }
+  ]
+}
