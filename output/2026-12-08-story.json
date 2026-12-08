@@ -1,0 +1,66 @@
+{
+  "title": "دمعة ف الصمت",
+  "description": "قصة مؤثرة على صانع خزف مغربي عجوز كيودع الحرفة ديالو الأخيرة وكيسلمها لولدو بحب وفخر.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "العم الطاهر",
+      "appearance": "An elderly Moroccan man in his late 60s with deep wrinkles, warm brown eyes, a trimmed graying beard, and weathered hands stained with clay.",
+      "clothing": "A traditional worn-out beige linen jellaba and a simple white skullcap."
+    },
+    {
+      "name": "يوسف",
+      "appearance": "A young Moroccan man in his late 20s with short dark hair, kind eyes, and hands showing dedication and respect.",
+      "clothing": "A dark blue rolled-up sleeves cotton shirt stained with dry clay spots."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "العم الطاهر كيشوف بحزن فالمعلمة الأخيرة ديال الفخار لي وجدات، وكتظهر عليه ملامح التعب والرضا.",
+      "visual_prompt": "Close up cinematic vertical shot of an elderly Moroccan craftsman named El Amri with deep wrinkles and a graying beard, staring emotionally at a freshly shaped wet clay vase on a wooden potter's wheel in a rustic Fez workshop, warm golden hour sunlight filtering through dusty windows, highly detailed skin texture, photorealistic, 720p, 9:16",
+      "camera_movement": "Slow zoom in on the potter's face, focusing on his emotional expression",
+      "dialogue": "هدي آخر وحدة.. عطيتها عمري كامل.",
+      "sound_effects": "Faint sound of traditional Moroccan wind instruments, distant Medina street murmurs"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "يوسف كيدخل للورشة بحذر وكيوضع يدو على كتف باه باش يواسيه.",
+      "visual_prompt": "Medium shot vertical video, a young Moroccan man named Youssef with short dark hair and a dark blue linen shirt gently placing his hand on his aging father's shoulder inside a traditional Moroccan pottery workshop filled with shelves of earthenware, cinematic lighting, realistic textures, 720p, 9:16",
+      "camera_movement": "Smooth pan tracking Youssef entering from the background to the foreground",
+      "dialogue": "الخدمة ديالك مكاتموتش يا الوالد، باقية فينا.",
+      "sound_effects": "Soft footsteps on wooden floor, gentle fabric rustle"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "الأب كيهز راسو وكيعطي ولدو الأداة القديمة ديال النحت بفخر وابتسامة خفيفة.",
+      "visual_prompt": "Close-up vertical shot of weathered elderly hands passing a traditional wooden carving tool to younger, cleaner hands inside a dimly lit Moroccan workshop, shafts of light highlighting the clay dust in the air, emotional and dramatic, photorealistic, 720p, 9:16",
+      "camera_movement": "Macro tracking shot focusing strictly on the transfer of the tool between the two hands",
+      "dialogue": "هاذي سر المهنة.. دابا جا دورك باش تحميها.",
+      "sound_effects": "Subtle wooden clink, soft intake of breath"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "يوسف كيخد الأداة ويبتسم بثقة، وكيبدا يلمس الطين باش يبدا خدمتو الجديدة.",
+      "visual_prompt": "Medium close-up vertical video of Youssef looking down at the pottery tool with a determined and emotional smile, his hands touching the wet clay on the spinning wheel, warm ambient studio lighting, highly detailed, 720p, 9:16",
+      "camera_movement": "Slow orbital rotation around Youssef as he begins shaping the clay",
+      "dialogue": "كنوعدك غادي يبقى اسمنا حي فهاد الصنعة.",
+      "sound_effects": "The rhythmic spinning of the potter's wheel, wet clay squishing softly"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "لقطة واسعة للزوج واقفين بجوج فالفرحة وسط الورشة، والطلة ديال الشمس كاتشعشع على الفخار.",
+      "visual_prompt": "Wide angle vertical cinematic shot of an elderly Moroccan father and his adult son standing side by side smiling proudly inside a sunlit traditional pottery workshop in Morocco, surrounded by finished ceramic masterpieces, beautiful golden hour rim lighting, masterpiece, 720p, 9:16",
+      "camera_movement": "Slow pull back revealing the entire atmospheric workshop",
+      "dialogue": "الصنعة روح.. ماشي غير طين.",
+      "sound_effects": "Warm uplifting Moroccan Oud string melody fading out, gentle breeze sound"
+    }
+  ]
+}
