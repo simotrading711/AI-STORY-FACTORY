@@ -1,0 +1,66 @@
+{
+  "title": "دمعة على عتبة الدار",
+  "description": "قصة مؤثرة على شاب مغربي كيودع مواليه باش يمشي يقلب على مستقبل فبلاد الناس، وكيكتشف بلي الحب ديال العائلة هو أغلى ما كاين.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "مهدي",
+      "appearance": "A 26-year-old Moroccan man with short dark wavy hair, expressive brown eyes, and a neat short beard.",
+      "clothing": "Wearing a faded denim jacket over a plain white t-shirt and dark jeans."
+    },
+    {
+      "name": "المهدي يما (فاطمة)",
+      "appearance": "A 55-year-old traditional Moroccan mother with warm wrinkles, kind eyes, and gentle facial features.",
+      "clothing": "Wearing a traditional white and blue embroidered Moroccan kaftan with a simple white headscarf."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "مهدي واقف قدام الباب ديال الدار القديمة فالمدينة العتيقة، هاز صاك كبير وحزين.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of a 26-year-old Moroccan man standing outside an old blue wooden door in a traditional Moroccan medina, holding a large travel duffel bag, dramatic golden hour lighting, hyper-realistic, 720p",
+      "camera_movement": "Slow push-in shot focusing on the character's melancholic face",
+      "dialogue": "صافي الوالدة، جا الوقت باش نمشي ونحقق داكشي لي وعدتك بيه.",
+      "sound_effects": "Distant sounds of a medina alley, soft melancholic oud music"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "الأم كتقرب من ولدها وكاتمسح ليه وجهه بحنان ودموعها فعينها.",
+      "visual_prompt": "Close-up vertical shot of a 55-year-old Moroccan mother in a white headscarf gently touching her son's face with tears in her eyes, warm interior lighting, emotional atmosphere, realistic, 720p",
+      "camera_movement": "Gentle panning shot from mother's hands to son's emotional expression",
+      "dialogue": "الله يرضي عليك وليدي، رد بالك من راسك وما تنساش شكون أنت ومنين جيتي.",
+      "sound_effects": "Soft sigh, gentle wind blowing through the courtyard"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيعنقماه بحرارة وباغي يخبي دموعه باش ما يشوفهمش.",
+      "visual_prompt": "Medium vertical shot of the Moroccan man embracing his mother tightly in the doorway of the traditional house, emotional farewell, realistic cinematic style, 720p",
+      "camera_movement": "Handheld slight shaky camera to add emotional realism",
+      "dialogue": "ما تخافيش عليا الوالدة، غانرجع في أقرب وقت وراسي مرفوع.",
+      "sound_effects": "Cloth rustling during the embrace, muffled breathing"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيتمشى فوجه الزنقة الضيقة كيشوف اللور وكيودعها بيده.",
+      "visual_prompt": "Vertical wide shot of the Moroccan man walking away down a narrow sunny alleyway in the medina, turning back to wave goodbye, cinematic lighting, 720p",
+      "camera_movement": "Tracking shot following the man from behind as he walks away",
+      "dialogue": "بالسلامة الوالدة، دعيواتك معايا!",
+      "sound_effects": "Footsteps echoing on cobblestone, distant street vendors"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "الأم واقفة كاتبكي بصمت وكاتشوف فالسماء، مع كتابة رسالة مؤثرة فالآخر.",
+      "visual_prompt": "Vertical close-up of the Moroccan mother standing alone in the doorway, looking up at the sky with a tearful hopeful smile, cinematic sunset glow, 720p",
+      "camera_movement": "Slow zoom out revealing the empty doorstep and the historical door",
+      "dialogue": "الله يفتحها عليك فكل خطوة وليدي، الغربة غربة الروح ماشي الدار.",
+      "sound_effects": "Emotional cinematic strings fading out with a gentle breeze"
+    }
+  ]
+}
