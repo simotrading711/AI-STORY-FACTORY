@@ -1,0 +1,61 @@
+{
+  "title": "ريح العود",
+  "description": "قصة مؤثرة على صانع عود تقليدي مسن في فاس يحاول الحفاظ على حرفته الأخيرة قبل أن يغادر المدينة.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "المهدي",
+      "appearance": "An elderly Moroccan man in his late 60s, deep wrinkles, kind warm brown eyes, short graying hair and a trimmed white beard.",
+      "clothing": "A traditional beige Moroccan jellaba over a simple white cotton shirt, and worn leather slippers."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيجلس بوحدو في دكيكتو القديمة بفاس العتيقة كيمسح عود خشبي بدموع في عينيه.",
+      "visual_prompt": "Close up cinematic shot of an elderly Moroccan craftsman carefully wiping dust off a traditional wooden oud in a dimly lit historic workshop in Fes, warm amber lighting, detailed wood texture, cinematic realistic 720p, 9:16",
+      "camera_movement": "Slow cinematic push in towards the artisan's hands and face",
+      "dialogue": "صافي هذي هي النهاية... هاد الصنعة هي حياتي كاملة.",
+      "sound_effects": "Soft wind blowing through ancient alleys, faint distant call to prayer"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيفكر في الماضي، كيشوف تصويرة قديمة ولدو اللي سافر ومارجعش.",
+      "visual_prompt": "Medium vertical shot of the elderly Moroccan artisan looking at an old faded black and white photograph hanging on a textured earthen wall, sentimental expression, dust particles floating in a ray of sunlight, cinematic realistic 720p, 9:16",
+      "camera_movement": "Gentle panning shot from the photograph to the artisan's emotional face",
+      "dialogue": "فينك ولدي؟ خليتيني بوحدي فهاد الدنيا الواسعة.",
+      "sound_effects": "Melancholic traditional oud string pluck echoing softly"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيهز العود بوقار وكيبدا يعزف لحن خفيف ومؤثر بزاف.",
+      "visual_prompt": "Vertical cinematic shot of the elderly Moroccan man sitting on a wooden stool, holding the oud close to his chest and gently strumming the strings, emotional expression, warm lighting casting long shadows in the workshop, 720p, 9:16",
+      "camera_movement": "Slow orbiting camera movement around the character",
+      "dialogue": "اللحن هادا ليك أ ولدي، عساك تسمعو فين ما كنتي.",
+      "sound_effects": "Warm, emotional acoustic oud melody playing softly"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "باب الدكان كيتفتح بشوية، وكيدخل شاب صغير مبتسم كيشبه ليه كيسولو على الصنعة.",
+      "visual_prompt": "Medium shot of a young Moroccan man opening the old wooden door of the workshop, warm afternoon sunlight flooding inside, illuminating the dust and the smiling face of the elderly artisan turning around, cinematic realistic 720p, 9:16",
+      "camera_movement": "Static shot with a subtle zoom in on the doorway",
+      "dialogue": "سلام الوالد، واش ممكن نتعلم هاد الحرفة الجميلة؟",
+      "sound_effects": "Creaking old wooden door opening, birds chirping outside"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيبتسم بفرحة ودموع الأمل في عينيه، وكيعطي العود للشاب باش يبداو جيل جديد.",
+      "visual_prompt": "Close up shot of the elderly Moroccan craftsman handing the wooden oud to the young man, both holding it together, tears of joy in the old man's eyes, hopeful and inspiring cinematic ending, 720p, 9:16",
+      "camera_movement": "Slow upward tilting shot from their hands to their smiling faces",
+      "dialogue": "مرحباً ولدي، الصنعة عمرها تموت مادام القلب كينبض.",
+      "sound_effects": "Inspiring and warm uplifting oud melody blending with ambient city sounds"
+    }
+  ]
+}
