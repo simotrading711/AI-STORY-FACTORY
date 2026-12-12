@@ -1,0 +1,66 @@
+{
+  "title": "ريح الوداع",
+  "description": "قصة مؤثرة عن شاب مغربي يودع أمه العجوز قبل سفره للبحث عن مستقبل أفضل في أوروبا، مابين دمعة الوداع وأمل اللقاء.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "مهدي",
+      "appearance": "A 28-year-old Moroccan man with short dark wavy hair, kind brown eyes, a trimmed beard, and a warm, emotional expression.",
+      "clothing": "A plain grey cotton hoodie, a dark blue denim jacket, and faded blue jeans."
+    },
+    {
+      "name": "حليمة",
+      "appearance": "A 60-year-old Moroccan mother with gentle wrinkles, warm compassionate eyes, and grey hair partially covered by a traditional white scarf.",
+      "clothing": "A traditional maroon Moroccan kaftan with subtle gold embroidery and a white wool shawl over her shoulders."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيشوف في أمه بحزن وهو هاز صاك السفر فوق كتفو في دار تقليدية مغربية قديمة.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of a 28-year-old Moroccan man with short wavy hair and a trimmed beard, wearing a grey hoodie and denim jacket, holding a travel backpack. He stands in the courtyard of a traditional Moroccan rihab with warm golden hour sunlight filtering through. Photorealistic, emotional close-up on his melancholic eyes, 720p.",
+      "camera_movement": "Slow steady push-in towards the character's face, capturing deep emotion.",
+      "dialogue": "صافي الوالدة، جا وقت باش نمشي. دعيواتك معايا هما راس مالي.",
+      "sound_effects": "Faint distant sound of a traditional Moroccan neighborhood, gentle wind blowing through the courtyard."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "الأم حليمة كتمسح دموعها وكتشد فيد ولدها بحنان كبير وسط الدار.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of a 60-year-old Moroccan mother with a traditional white scarf and maroon kaftan, gently holding her son's hands with tears in her eyes. Warm interior lighting highlighting authentic Moroccan mosaic tiles in the background. Photorealistic, emotional depth of field, 720p.",
+      "camera_movement": "Gentle panning shot moving from their clasped hands up to their emotional faces.",
+      "dialogue": "الله يرضي عليك ولدي مهدي، الله يسهل عليك ويفتح في وشك ببان الخير فين ما طحتي.",
+      "sound_effects": "Soft emotional oud background music starts playing softly."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيبوس راس أمه بحب وامتنان كبير وكيوعدها بالرجوع.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of the 28-year-old Moroccan man bending down to kiss his mother's forehead. The mother closes her eyes in a silent, heartfelt prayer. Moody emotional lighting, authentic Moroccan living room decor in the soft-focus background, 720p.",
+      "camera_movement": "Slow orbital camera movement around the mother and son embracing.",
+      "dialogue": "كوني هانية الوالدة، غير نوقف على رجلي غادي نرجع ليك، مغادش نخليك بوحدك.",
+      "sound_effects": "Deep emotional sigh, subtle echoing sounds in the old house."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيدور باش يخرج من باب الدار الكبيرة وهو كيفضل مايلتفتش باش ميزيدش يبكيها.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of the Moroccan man walking away towards the heavy wooden traditional Moroccan door, holding his backpack tightly. His expression is heartbroken. The mother is blurred in the background watching him leave. High contrast dramatic lighting, 720p.",
+      "camera_movement": "Tracking shot following the man from behind as he walks towards the exit.",
+      "dialogue": "بالسلامة الوالدة، ادعي معايا الله يرحم الوالدين.",
+      "sound_effects": "Footsteps echoing on tiled floor, heavy wooden door creaking slightly."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "الأم بوحدها واقفة في الباب كتشوف في الشارع الفارغ وقلبها مع وليدها.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of the elderly Moroccan mother standing alone at the open doorway, looking out into the narrow sunny alleyway of the old medina. A single tear rolls down her cheek, holding a prayer bead in her hand. Emotional cinematic ending, 720p.",
+      "camera_movement": "Very slow static shot zooming out slightly to emphasize her solitude and resilience.",
+      "dialogue": "الله في عونك أ كبيدي، الله يرضي عليك دنيا وأخيرة.",
+      "sound_effects": "Melancholic oud music fading out with the distant sound of a seagull, symbolizing the sea and departure."
+    }
+  ]
+}
