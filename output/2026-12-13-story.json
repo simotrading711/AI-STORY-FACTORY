@@ -1,0 +1,66 @@
+{
+  "title": "دمعة على عتبة الدار",
+  "description": "قصة مؤثرة عن شاب مغربي يودع أمه العجوز قبل السفر بحثاً عن مستقبل أفضل، لتجسد مشاعر الفراق والأمل في الدار البيضاء.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "مهدي",
+      "appearance": "A 28-year-old Moroccan man with short dark curly hair, warm brown eyes, clean-shaven face, emotional and sincere expression.",
+      "clothing": "A dark green olive bomber jacket over a simple grey hoodie, and dark blue jeans."
+    },
+    {
+      "name": "حليمة",
+      "appearance": "A 60-year-old Moroccan mother with gentle wrinkled face, kind brown eyes, silver hair partially covered by a traditional white headscarf.",
+      "clothing": "A traditional maroon Moroccan kaftan with subtle golden embroidery and a white wool shawl around her shoulders."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "مهدي واقف قدام باب الدار الفاسية العتيقة هاز صاكو، وأمه كتشوف فيه بعينين مدمعين.",
+      "visual_prompt": "Cinematic vertical shot 9:16, a 28-year-old Moroccan man standing at the wooden door of an old traditional Moroccan house, holding a travel duffel bag, looking back at his elderly mother with a sad expression, warm golden hour sunlight, hyper-realistic, 720p",
+      "camera_movement": "Slow steady push-in towards the man's face showing his emotional eyes.",
+      "dialogue": "مهدي: الوالدة، ادعي معايا.. راه السفر صعيب والقلب متعلق.",
+      "sound_effects": "Subtle ambient street sounds of a quiet old medina, distant seagull calls, gentle wind."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "الأم كتقرب لولدها وكتعطيه تميمة صغيرة وكتدعي معاه بحرارة.",
+      "visual_prompt": "Close-up vertical shot 9:16, an elderly Moroccan woman with a white headscarf and maroon kaftan holding her son's face with both wrinkled hands, kissing his forehead, emotional tender moment, soft indoor lighting, cinematic depth of field, 720p",
+      "camera_movement": "Slow handheld camera capturing the intimate emotional embrace.",
+      "dialogue": "حليمة: سير أولدي الله يرضي عليك، الله يفتح عليك أبواب الرزق ويسهل طريقتك.",
+      "sound_effects": "Soft emotional traditional ney flute music fading in, sound of gentle sigh and fabric rustling."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيبتسم بحزن وكيوعد أمه بأنه غادي يرجع ويحقق ليها حلمها.",
+      "visual_prompt": "Medium vertical shot 9:16, the same Moroccan man in green bomber jacket and grey hoodie holding his mother's hands tightly, giving a reassuring warm smile despite tears in his eyes, traditional Moroccan living room background with zellige tiles, 720p",
+      "camera_movement": "Gentle pan from their clasped hands up to their emotional faces.",
+      "dialogue": "مهدي: كوني هانية الوالدة، غادي نحقق داكشي لي بغيت ونرجع ليك في أسرع وقت.",
+      "sound_effects": "Deep emotional ambient drone sound mixed with faint distant city traffic."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيدور وكيطوِي عتبة الباب، غادي فزقة ضيقة ديال المدينة العتيقة.",
+      "visual_prompt": "Wide vertical shot 9:16, the young man walking away down a narrow historic Moroccan alleyway away from the camera, holding his travel bag, sunlight casting long shadows on the old walls, cinematic atmosphere, 720p",
+      "camera_movement": "Slow tracking shot following behind the character as he walks away.",
+      "dialogue": "حليمة: الله يرضي عليك أولدي.. رد بالك لراسك.",
+      "sound_effects": "Footsteps echoing on cobblestone, distant sound of a passing moped."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "الأم كتشوف فيه حتى كيبعد، وكترفع يديها لسما كتدعي معاه بكل حب.",
+      "visual_prompt": "Medium vertical shot 9:16, the elderly mother standing at the doorway, watching him leave, raising her hands in a traditional dua prayer, tears shining in her eyes, glowing sunset light illuminating her face, powerful emotional closing, 720p",
+      "camera_movement": "Slow zoom out, leaving the mother centered in the frame surrounded by the historic architecture.",
+      "dialogue": "حليمة: الله يحفظك ليا وليدي.. طريق السلامة.",
+      "sound_effects": "Warm emotional cinematic music swelling to a peaceful, touching climax, then fading out."
+    }
+  ]
+}
