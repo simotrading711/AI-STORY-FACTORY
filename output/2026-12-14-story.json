@@ -1,0 +1,61 @@
+{
+  "title": "ريح العيد",
+  "description": "قصة مؤثرة على أب مغربي كيكافح باش يشري اللعبة لبنتو الصغيرة فصعوبات الحياة.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "المهدي",
+      "appearance": "A 35-year-old Moroccan man with tired warm eyes, short dark beard, and a caring expression.",
+      "clothing": "A faded brown leather jacket over a worn grey sweater and dark jeans."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "المهدي واقف قدام واجهة متجر لعب الأطفال فمدينة فاس العتيقة، كيشوف فدمية غالية ووجهه كيعكس الحزن.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of a 35-year-old Moroccan man with short dark beard and warm tired eyes, wearing a faded brown leather jacket, looking sadly at an expensive doll inside a traditional old Medina toy shop window in Fes at dusk, glowing warm lights reflecting on glass, photorealistic, 720p",
+      "camera_movement": "Slow push-in on the man's face reflecting in the shop window glass",
+      "dialogue": "يا ربي تقدرني، بنتي كتحلم بيها من شحال هذي.",
+      "sound_effects": "Muffled street chatter, distant Moroccan oud music, soft evening wind"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيحسب فلوس قليلة بيده وسط الزحام ديال السوق التقليدي، والهم مبيّن عليه.",
+      "visual_prompt": "Cinematic vertical 9:16 medium close-up of the same Moroccan man with faded brown leather jacket and dark beard counting a few crumpled Moroccan Dirham banknotes in his palms inside a crowded bustling Fes market, warm lantern lighting, realistic emotional expression, 720p",
+      "camera_movement": "Subtle handheld camera slowly moving around his hands and face",
+      "dialogue": "غير النص لي كاين... واش غادي تكفيني؟",
+      "sound_effects": "Crowd murmur, footsteps on cobblestones, metal merchant shutter closing"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيهضر مع بائع متجول كبير فالسّن، وكيتوسلو باش ينقص ليه من الثمن.",
+      "visual_prompt": "Cinematic vertical 9:16 two-shot of the same Moroccan man in his brown leather jacket negotiating gently with an elderly Moroccan merchant with a white beard inside a narrow alleyway, warm yellow shop lights, realistic textures, 720p",
+      "camera_movement": "Gentle pan from the merchant's face to the man's hopeful eyes",
+      "dialogue": "عطني عافاك فهاد اللعبة، راه عيد ميلاد بنتي اليوم وما عنديش باش نزيد.",
+      "sound_effects": "Coins clinking, gentle street ambiance"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "البائع كيبتسم بحنان وكيحط اللعبة فصاك ديال الكاغط وكيطبطب على كتف المهدي.",
+      "visual_prompt": "Cinematic vertical 9:16 close-up shot of the elderly Moroccan merchant smiling warmly and handing a wrapped toy in a brown paper bag to the same man in the faded brown leather jacket, emotional moment, soft cinematic lighting, 720p",
+      "camera_movement": "Smooth push-in on the exchange of the paper bag",
+      "dialogue": "خذها يا ولدي، الفرحة ديال الأطفال ما كتعوضش بالفلوس.",
+      "sound_effects": "Warm supportive pat on the shoulder, rustling paper bag"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيدخل للدار وكيقدم اللعبة لبنتو الصغيرة لي كتنقز بالفرحة، وهو كيمسح دموع الفرحة من عينيه.",
+      "visual_prompt": "Cinematic vertical 9:16 medium shot of the same Moroccan man in his brown leather jacket kneeling down in a modest Moroccan living room, handing the toy to his smiling little daughter, wiping a tear of joy from his eye, warm indoor lighting, 720p",
+      "camera_movement": "Slow pull-back revealing the happy family moment, ending on a warm emotional note",
+      "dialogue": "عيد ميلاد سعيد يا أميرتي، بابا ديما كيوعد وكيحقق.",
+      "sound_effects": "Child laughing with joy, warm heartfelt acoustic background music"
+    }
+  ]
+}
