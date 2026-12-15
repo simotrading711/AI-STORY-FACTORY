@@ -1,0 +1,66 @@
+{
+  "title": "دمعة الصنارة",
+  "description": "قصة مؤثرة على شواطئ أصيلة، حيث يودع أب ابنه المهاجر سراً قبل رحيله الصعب.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "العم أحمد",
+      "appearance": "An elderly Moroccan man in his late 60s, weathered face with deep wrinkles, warm brown eyes, short gray hair, and a trimmed gray beard.",
+      "clothing": "A faded blue traditional Moroccan djellaba over a white shirt, and worn leather babouche shoes."
+    },
+    {
+      "name": "يوسف",
+      "appearance": "A young Moroccan man in his late 20s, short dark curly hair, clean-shaven, with expressive, melancholic dark eyes.",
+      "clothing": "A dark green hooded sweatshirt and faded blue jeans."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "العم أحمد كيجلس بوحدو فوق صخرة في شاطئ أصيلة وقت الغروب، شاد صنارة الحوت وعينيه في الأفق البعيد.",
+      "visual_prompt": "Close-up cinematic shot of an elderly Moroccan man sitting on a wet rock by the Atlantic ocean during a dramatic golden hour sunset. Weathered face, thoughtful expression, holding a fishing rod. 720p, vertical 9:16, photorealistic, emotional atmosphere.",
+      "camera_movement": "Slow cinematic zoom in on the old man's face, capturing the reflection of the sunset in his eyes.",
+      "dialogue": "البحر كيبقى هو الصديق الوحيد لي ماكيعرفش الغدر.",
+      "sound_effects": "Gentle crashing waves, distant seagulls calling, soft wind blowing."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "يوسف كيجي بشوية وكيوقف مور والده، هاز صاك كبير في كتفو وملامح وجهه كلها حزن وتردد.",
+      "visual_prompt": "Medium shot of a young Moroccan man standing behind the elderly man on the rocky shore, wearing a dark green hoodie and carrying a heavy backpack. Golden hour lighting, melancholic mood, authentic Moroccan coastal background with whitewashed walls in the distance. 720p, vertical 9:16.",
+      "camera_movement": "Pan from the ocean to the young man stepping quietly into the frame, focusing on his heavy backpack.",
+      "dialogue": "الوالد.. الطيارة غاتقرب تعمر، جيت باش نودعك.",
+      "sound_effects": "Footsteps crunching on wet pebbles, sound of waves."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "العم أحمد كيتفتق عند سماع صوت ولده، وكيحط الصنارة ببطء ووجهه كيعكس صراع داخلي كبير.",
+      "visual_prompt": "Medium close-up of the elderly man turning his head slowly to look at his son with tears welling up in his eyes. The son stands blurred in the background. Warm sunset lighting casting long shadows. 720p, vertical 9:16, highly emotional cinematic style.",
+      "camera_movement": "Slow rack focus from the fishing rod in the foreground to the old man's tearful face.",
+      "dialogue": "جيتي اخديجي.. كنت خايف تمشي بلا ما تشوف عيون بوك للمرة الاخيرة.",
+      "sound_effects": "Subtle emotional ambient strings, gentle sea breeze."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "يوسف كينزل لجنب والده وعينيه دمعوا، وكيعانقو بحرارة وعقدة الفراق كاتبان فيهم بجوج.",
+      "visual_prompt": "Close-up shot of the father and son embracing tightly on the Moroccan beach as the sun dips below the horizon. Warm golden light fading into twilight blues. Detailed textures of their clothing and skin. 720p, vertical 9:16, cinematic realism.",
+      "camera_movement": "Handheld slight shake adding emotional intimacy, slow orbiting movement around the hugging figures.",
+      "dialogue": "سمح لي الوالد، ضاقت بيا البلاد.. بغيت مستقبل احسن.",
+      "sound_effects": "Deep emotional sigh, muffled fabric shifting, soft crashing waves."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "العم أحمد كيشوف في ولده وهو غادي في اتجاه الطريق، وكيطبع قبلة على يده ويهزها للسماء.",
+      "visual_prompt": "Wide shot of the young man walking away up the stone path from the beach into the evening twilight, while the father sits alone on the rock, looking up at the sky. Moody blue hour lighting, street lamps starting to glow in Asilah. 720p, vertical 9:16.",
+      "camera_movement": "Static wide shot, slowly fading to black as the father raises his hand in a silent blessing.",
+      "dialogue": "الله يرضي عليك ولدي.. سير الله يسهل طريقك ويسر أمرك.",
+      "sound_effects": "Distant fading footsteps, wind blowing through town alleys, soft emotional musical fade out."
+    }
+  ]
+}
