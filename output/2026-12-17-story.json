@@ -1,0 +1,61 @@
+{
+  "title": "ريح العيد",
+  "description": "قصة مؤثرة على أب مغربي كافح بوحدة في العاصمة ليوفر لصالحه وصال ابنته أبسط فرحة في عيد الأضحى.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "المهدي",
+      "appearance": "A 45-year-old Moroccan man with weathered skin, deep warm brown eyes, short greying black hair, and a neatly trimmed salt-and-pepper beard.",
+      "clothing": "A faded blue traditional Moroccan jellaba over a simple white t-shirt and worn-out leather babouches."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "المهدي واقف بوحده فسطح دالدار القديمة بالدينة القديمة دكش كيشوف فالسماء ودمعة فعينيه.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of a 45-year-old Moroccan man standing alone on a rustic rooftop in the Medina of Casablanca during sunset, weathered skin, warm brown eyes, short greying hair, salt-and-pepper beard, wearing a faded blue jellaba, looking up at the sky with a tear on his cheek, dramatic golden hour lighting, photorealistic, 720p.",
+      "camera_movement": "Slow push-in on the man's face, focusing on the tear.",
+      "dialogue": "يا ربي تقبل مني، هاد العام غيكون غير الخير بنتي.",
+      "sound_effects": "Distant city noises, call to prayer echoing softly, wind blowing."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "المهدي هبط لتحت فالدرب كيحاول يبيع بعض الأغراض القديمة باش يجمع ثمن أضحية العيد.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of the same 45-year-old Moroccan man in a faded blue jellaba, standing in a narrow bustling Casablanca alleyway, holding old vintage items on a small wooden mat trying to sell them, worried expression, realistic skin texture, moody shadows, 720p.",
+      "camera_movement": "Tracking shot moving slowly past the market crowd to reveal his tired face.",
+      "dialogue": "شكون يشريه بثمن مناسب؟ الله يجازيكم بخير.",
+      "sound_effects": "Market chatter, footsteps, background Moroccan traffic."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "المهدي شاد فالهاتف وكيتهضر مع بنتو الصغيرة لي كتتسناه يرجع للدار.",
+      "visual_prompt": "Cinematic vertical 9:16 medium close-up of the same Moroccan man with short greying hair and blue jellaba, holding an old smartphone to his ear at night under a warm yellow streetlamp, talking with a gentle comforting smile hiding his sadness, realistic lighting, 720p.",
+      "camera_movement": "Static shot with subtle handheld shake for emotional intimacy.",
+      "dialogue": "ألو زينة بابا، قربت نجي دابا وجيب معايا داكشي باش فرحي.",
+      "sound_effects": "Phone ringing tone, gentle night crickets, distant traffic."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "المهدي دخل للدار هاز بصلة ولعبة صغيرة بلا خروف، وكيشوف فبنتو بحب كبير.",
+      "visual_prompt": "Cinematic vertical 9:16 warm indoor shot of the same Moroccan man in his faded blue jellaba, entering a dimly lit modest Moroccan living room, holding a small wrapped gift and a modest toy, looking down with unconditional love, cinematic cozy lighting, 720p.",
+      "camera_movement": "Panning from the door to his warm, loving facial expression.",
+      "dialogue": "العيد الحقيقي هو فمنزلنا وفضحكتك أ بنتي.",
+      "sound_effects": "Creaking wooden door opening, soft emotional oud background music."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "البنت الصغيرة عانقات بوها بحب كبير، والمهدي غمض عينيه بارتياح تام.",
+      "visual_prompt": "Cinematic vertical 9:16 emotional close-up shot of the same Moroccan man in his blue jellaba embracing his young daughter tightly in their modest living room, closing his eyes in pure relief and unconditional love, warm sunset glow through the window, 720p.",
+      "camera_movement": "Very slow gentle zoom out capturing the warm embrace.",
+      "dialogue": "الله يخليك ليا أب بابا، أنت هو كلشي عندي.",
+      "sound_effects": "Warm heartwarming music swelling, gentle sigh of relief."
+    }
+  ]
+}
