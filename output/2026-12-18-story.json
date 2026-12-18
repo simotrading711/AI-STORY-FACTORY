@@ -1,0 +1,61 @@
+{
+  "title": "ريح الوفاء",
+  "description": "قصة مؤثرة عن ابنة تعود إلى قريتها القديمة بالأطلس لتسترجع ذكريات أبيها الراحل وتحافظ على إرثه.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "مينة",
+      "appearance": "A 26-year-old Moroccan woman with warm brown eyes, long dark wavy hair tied in a loose low ponytail, natural skin tone with a gentle melancholic expression.",
+      "clothing": "A traditional embroidered mustard yellow Moroccan cardigan over a simple white linen shirt, and a dark wool scarf draped over her shoulders."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "مينة كتقف قدام باب دارهم القديمة فالطين والأطلس، والدموع فعينها وهي كاتمسح الغبار على الحائط.",
+      "visual_prompt": "Cinematic vertical shot, a 26-year-old Moroccan woman with dark wavy hair touching an old mudbrick wall in a traditional Atlas mountain village, golden hour warm lighting, highly detailed texture, photorealistic, 720p, 9:16.",
+      "camera_movement": "Slow steady push-in towards her emotional face.",
+      "dialogue": "شحال اشتقت لهاد الريحة، بحالا باقي هنا.",
+      "sound_effects": "Soft mountain wind blowing, distant dog bark."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "مينة كدخل للدار وكتلقى صندالة باباها العتيقة محطوطة، كتهزها وكتشمها بحنين كبير.",
+      "visual_prompt": "Interior dimly lit Moroccan mud house, a young woman holding an old worn leather traditional Moroccan sandal, dust motes dancing in sunbeams coming through a small wooden window, emotional close-up shot, photorealistic, 720p, 9:16.",
+      "camera_movement": "Pan down from her face to her hands holding the sandal, static tripod.",
+      "dialogue": "علاش خليتيني بوحدي فهاد الدنيا الواسعة؟",
+      "sound_effects": "Creaking old wooden door, soft indoor acoustic reverb."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "مينة جالسة فوق الطاسة القديمة فالسطح كتشوف فالجبال، وحاملة تصويرة قديمة ديالها مع باباها.",
+      "visual_prompt": "Rooftop view of the Atlas mountains at sunset, the same Moroccan woman sitting on an old rug, holding a faded framed photograph, wind gently moving her hair and scarf, cinematic lighting, 720p, 9:16.",
+      "camera_movement": "Slow orbit around the character showing the vast mountain background.",
+      "dialogue": "با، وعدتك غانمشي للقدام وما ننساش أصلنا.",
+      "sound_effects": "Howling mountain wind, rustling dry leaves."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "مينة كتاخد مكنسة قديمة وبدا كتنظف العتبة ديال الدار بعزم وإصرار باش تحيي الذكرى.",
+      "visual_prompt": "Medium shot of the Moroccan woman sweeping the dusty entrance of the traditional house with energy and determination, warm sunlight casting long shadows, photorealistic, 720p, 9:16.",
+      "camera_movement": "Tracking shot moving slowly backwards as she sweeps forward.",
+      "dialogue": "غادين نبقاو هنا، وريحتك غاتسكن ديما فهاد الحواري.",
+      "sound_effects": "Sound of sweeping dust on stone, birds chirping."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "مينة كتوقف، كبتسم بدموع الفخر وهي شاعلة شمعة تقليدية بالليل فالدار.",
+      "visual_prompt": "Close-up of the Moroccan woman's face illuminated by the warm flickering light of a traditional candle inside the cozy restored room at night, smile mixed with tears, cinematic depth of field, 720p, 9:16.",
+      "camera_movement": "Slow pull-back revealing the warm glowing window from outside.",
+      "dialogue": "الله يرحمك يا با، الروح ما كتخلاش.",
+      "sound_effects": "Crackle of a small candle flame, gentle night crickets."
+    }
+  ]
+}
