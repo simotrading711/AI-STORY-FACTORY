@@ -1,0 +1,66 @@
+{
+  "title": "ريح العيد",
+  "description": "قصة مؤثرة على أب مغربي كيكافح باش يشري هدايا العيد لولدو الصغير وسط ظروف مادية صعبة.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "المهدي",
+      "appearance": "A 38-year-old Moroccan man with short black hair, warm brown eyes, a trimmed beard with silver hairs, and a tired yet loving expression.",
+      "clothing": "Faded grey cotton jacket over a worn blue shirt, and dark trousers."
+    },
+    {
+      "name": "يوسف",
+      "appearance": "A 7-year-old Moroccan boy with big curious brown eyes, short messy dark hair, and an innocent smile.",
+      "clothing": "A clean yellow t-shirt and blue jeans."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيحسب فلوس قليلة بزاف في محفظة قديمة وهو حزين في دكان شعبي بمدينة فاس.",
+      "visual_prompt": "Vertical 9:16 cinematic shot, close-up of a 38-year-old Moroccan man with short black hair and a trimmed beard, counting a few worn-out Moroccan Dirham banknotes in a dark old leather wallet. Warm moody lighting from a single overhead bulb in a small traditional Moroccan shop, cinematic depth of field, 720p, realistic textures.",
+      "camera_movement": "Slow push-in zoom on the man's anxious eyes and hands holding the money.",
+      "dialogue": "ياربي تقادني هاد البركة.. العيد قرب وولدي كيتسنى.",
+      "sound_effects": "Faint distant street sounds of Medina, rustling of old paper banknotes."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كيشوف في واجهة زجاجية ديال محل للألعاب فيها صباط زوين وغالي.",
+      "visual_prompt": "Vertical 9:16 medium shot, the same 38-year-old Moroccan man with short black hair wearing a faded grey jacket, standing outside a brightly lit toy and shoe store in a bustling Moroccan alleyway at dusk. He is looking sadly at a pair of new children's shoes behind the glass. Cinematic reflections on the glass, moody atmosphere, 720p.",
+      "camera_movement": "Pan slowly from the shoes in the window to the sad reflection of the man's face.",
+      "dialogue": "غاليين بزاف.. واش غانقدر نفرحك ولدي؟",
+      "sound_effects": "Muffled sounds of people walking by, distant vendors calling out."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "يوسف الصغير كيجي كيجري عند باب الدار وكيتسقبل باباه بابتسامة بريئة.",
+      "visual_prompt": "Vertical 9:16 medium shot, a 7-year-old Moroccan boy with short messy dark hair and a yellow t-shirt, running eagerly towards the camera inside a modest Moroccan courtyard with traditional zellige tiles. Warm golden hour sunlight filtering through, realistic skin textures, 720p.",
+      "camera_movement": "Handheld tracking shot moving backward as the boy runs forward smiling.",
+      "dialogue": "بابا جيتي! جبتي ليا الصباط ديال العيد كي وريتيني؟",
+      "sound_effects": "Footsteps pattering on tile floor, cheerful child laughter."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "المهدي كينزل لمستوى ولدو وكيحضنو بحب باش يخبي دموعه.",
+      "visual_prompt": "Vertical 9:16 close-up shot, the 38-year-old Moroccan man with short black hair and faded grey jacket kneeling down to hug his 7-year-old son in the courtyard. A tear glistening in the father's eye, emotional facial expressions, warm cinematic lighting, 720p.",
+      "camera_movement": "Static intimate close-up focusing on the emotional embrace between father and son.",
+      "dialogue": "مزالت مفاجأة يا ربيعي، الأهم عندي هو الفرحة اللي في عينيك.",
+      "sound_effects": "Soft emotional traditional oud string background music begins to play."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "الأب و ولدو غاديين شادين فيدين بعضياتهم نحو الأفق ووجههم فيه الأمل.",
+      "visual_prompt": "Vertical 9:16 wide shot, the same father and son walking away from the camera hand in hand down a narrow traditional Moroccan alley bathed in the golden light of sunset. Silhouettes against the warm glow, cinematic composition, inspiring message mood, 720p.",
+      "camera_movement": "Slow tracking shot following from behind as they walk away together into the sunset.",
+      "dialogue": "الماصوخ ديالي، فرحتك هي الدنيا وما فيها.",
+      "sound_effects": "Gentle wind blowing, uplifting cinematic music swelling up to a heartwarming finish."
+    }
+  ]
+}
