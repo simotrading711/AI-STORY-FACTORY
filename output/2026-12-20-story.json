@@ -1,0 +1,66 @@
+{
+  "title": "ريح الغربة",
+  "description": "قصة مؤثرة عن شاب مغربي يودع أمه العجوز قبل السفر بحثاً عن مستقبل أفضل، لتجسيد صراع البعد والشوق.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "يوسف",
+      "appearance": "A 28-year-old Moroccan man with short dark curly hair, a neatly trimmed beard, warm brown eyes, and an emotional, melancholic expression.",
+      "clothing": "A faded olive green utility jacket over a simple grey hoodie and dark jeans."
+    },
+    {
+      "name": "لخمة فاطمة",
+      "appearance": "A 65-year-old Moroccan mother with gentle wrinkles, kind expressive brown eyes, and grey hair partially covered by a traditional white scarf.",
+      "clothing": "A traditional Moroccan embroidered kaftan in deep maroon with a beige shawl draped over her shoulders."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "يوسف كايشوف فمستندات السفر وتذكرة الطائرة بقلب حزين بينما أمه كاتحط يدها على كتفو فدار مغربية تقليدية.",
+      "visual_prompt": "Cinematic vertical shot, 9:16, 720p. A young Moroccan man holding a passport and a flight ticket inside a dimly lit traditional Moroccan living room with zellige tiles. His elderly mother gently places her hand on his shoulder with a tearful gaze. Warm golden hour lighting, hyper-realistic, emotional atmosphere, shallow depth of field.",
+      "camera_movement": "Slow cinematic push-in toward their faces, focusing on the emotional tension.",
+      "dialogue": "يوسف: صافي الوالدة، هاديك هي الفرصة الوحيدة باش نغير حياتنا.",
+      "sound_effects": "Soft ambient room tone, distant street sounds from a Moroccan medina, gentle melancholic oud melody."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "الأم كاتبكي بصمت وكادور وجهها باش ما يشوفش دموعها، ويوسف كايحاول يبتسم باش يقويها.",
+      "visual_prompt": "Cinematic vertical shot, 9:16, 720p. Close-up on the elderly Moroccan mother wiping a tear with the edge of her white headscarf. Her son looks at her with deep sorrow in his eyes, trying to offer a reassuring smile. Rich textures, natural skin details, warm ambient lighting.",
+      "camera_movement": "Subtle handheld camera movement to emphasize intimacy and realism.",
+      "dialogue": "فاطمة: عارفة وليدي، بصح غيابك غادي يخلي الدار خاوية عليا.",
+      "sound_effects": "A soft sigh, cloth rustling, faint sound of wind blowing outside."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "يوسف كيجمع حوايجو فصاك الباكباك وكيعنق أمه بحرارة قبل ما يخرج.",
+      "visual_prompt": "Cinematic vertical shot, 9:16, 720p. The son hugging his mother tightly in the middle of a modest Moroccan hallway. Sunlight streams through an arched doorway, casting dramatic shadows. Photorealistic, emotional embrace, detailed clothing textures.",
+      "camera_movement": "Slow panning arc around the mother and son as they embrace.",
+      "dialogue": "يوسف: دعيو معايا الوالدة، والله ما ننسى خيرك وغادي نرجع قريب.",
+      "sound_effects": "Deep emotional breathing, sound of a zipper closing, gentle wind chime."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "يوسف خارج من الباب الكبير ديال الدار القديمة وكيلتفت موراه للمرة الأخيرة باش يشوف أمه.",
+      "visual_prompt": "Cinematic vertical shot, 9:16, 720p. A young Moroccan man walking away through a heavy wooden traditional Moroccan door, looking back one last time with tears in his eyes. The mother stands in the doorway, watching him leave silhouette style against the bright outdoor light.",
+      "camera_movement": "Pulling back slowly from the doorway, maintaining focus on the parting look.",
+      "dialogue": "فاطمة: الله يرضي عليك وليدي، الله يسهل عليك طريق السسلامة.",
+      "sound_effects": "Echoing footsteps on stone pavement, distant call to prayer fading in softly."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "مشهد ختامي مؤثر لأم واقفة بوحدها كتشوف فالشارع الخالي، مع رسالة عن قيمة رضا الوالدين.",
+      "visual_prompt": "Cinematic vertical shot, 9:16, 720p. Wide shot of the elderly mother standing alone at the threshold of the house, looking down the narrow, sunlit alley of an old Moroccan town. Cinematic grading, melancholic and inspiring mood, highly detailed environment.",
+      "camera_movement": "Very slow stationary shot, allowing the emotional weight of the empty space to linger.",
+      "dialogue": "فاطمة: رضا الوالدين هي راس مالك فالدنيا، الله يرضي عليك فكل خطوة.",
+      "sound_effects": "Gentle wind blowing through the alley, soft emotional piano notes fading out into silence."
+    }
+  ]
+}
