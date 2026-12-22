@@ -1,0 +1,66 @@
+{
+  "title": "ريح الوفاء",
+  "description": "قصة مؤثرة عن شاب مغربي يودع أمه العجوز قبل سفره للبحث عن لقمة العيش، في لقاء مليء بالدموع والحب.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "مهدي",
+      "appearance": "A 28-year-old Moroccan man with short dark wavy hair, kind brown eyes, neat short beard, and an emotional expression.",
+      "clothing": "A faded navy blue cotton hoodie over a plain white t-shirt and dark jeans."
+    },
+    {
+      "name": "فاطمة",
+      "appearance": "A 60-year-old Moroccan mother with gentle wrinkled face, warm expressive eyes, and graying hair partially covered by a traditional white scarf.",
+      "clothing": "A traditional maroon Moroccan kaftan with subtle gold embroidery."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كايشوف في حقيبة السفر المحطوطة قدام الباب بملامح حزينة، وأمه واقفة حداه كاتبكي بصمت.",
+      "visual_prompt": "Cinematic vertical 9:16 shot in a dimly lit traditional Moroccan living room. A 28-year-old Moroccan man with short wavy hair and a neat beard looks sadly at a worn leather travel bag on the tiled floor. His elderly mother in a maroon kaftan stands beside him, wiping a tear. Warm golden hour light streams through an arched window, dust motes dancing in the air, highly detailed, photorealistic, 720p.",
+      "camera_movement": "Slow cinematic push-in toward the man's emotional face, maintaining shallow depth of field.",
+      "dialogue": "مهدي: صافي الواليدة، هاداكشي لي كتب الله، خاصني نمشي.",
+      "sound_effects": "Faint distant sound of a passing car, ticking wall clock, and soft emotional wind."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "الأم كاتهز يدها المرتجفة وكاتمسح ليه وجه بحنان كبير وكاتوصيه.",
+      "visual_prompt": "Close-up vertical 9:16 shot. The 60-year-old Moroccan mother with a white headscarf gently places her wrinkled, trembling hand on her son's cheek. The young man closes his eyes feeling her warmth. Authentic Moroccan interior background with zellige tile wall details. Warm interior lighting, cinematic composition, emotional atmosphere, 720p.",
+      "camera_movement": "Very slow panning from the mother's hand to the son's tearful eyes.",
+      "dialogue": "فاطمة: رد بالك على راسك ولدي، الله يرضي عليك ويفتح بواب الرزق في وجهك.",
+      "sound_effects": "Soft gentle breathing, emotional cinematic violin swell starting quietly."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كايعنق أمه بقوة وبدموع حارقة، كيحاول يخفي خوفه من المستقبل.",
+      "visual_prompt": "Medium vertical 9:16 shot of the mother and son embracing tightly in the middle of the Moroccan living room. The man in the navy hoodie buries his face in his mother's shoulder, tears visible. The mother in her maroon kaftan holds him close, eyes closed in silent prayer. Cinematic lighting, photorealistic textures, 720p.",
+      "camera_movement": "Handheld subtle shaky camera movement to emphasize emotional instability and raw realism.",
+      "dialogue": "مهدي: ما تخافيش عليا الواليدة، غادي نرجع ونفرحك، كنقس ليك.",
+      "sound_effects": "Muffled deep sighs, fabric shifting, emotional strings building up."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كايحل الباب ويهز حقيبتو، وكايتلفت اللور للمرة الأخيرة باش يودع أمه.",
+      "visual_prompt": "Vertical 9:16 shot. The young man holding his leather travel bag, standing at the open traditional Moroccan wooden doorway. He turns his head back for a final lingering look at his mother. Outside, soft morning light floods the old alleyway. Cinematic contrast between the warm indoor light and bright exterior, 720p.",
+      "camera_movement": "Slow tracking shot following the man from behind as he steps towards the open door.",
+      "dialogue": "فاطمة: الله يسخر ليك طريقك ولدي، سير الله يعاونك.",
+      "sound_effects": "Creaking wooden door opening, faint street sounds of birds chirping in a Moroccan medina."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "الباب مسدود، والأم بوحدها جالسة هازّة سبحة وكاتدعي مع ولدها بدموع الفخر والأمل.",
+      "visual_prompt": "Vertical 9:16 shot. The elderly mother sitting alone on a traditional Moroccan salon couch, holding prayer beads in her trembling hands, looking towards the closed door with a bittersweet smile of hope. Soft morning light illuminating her face. High emotional resonance, cinematic realism, 720p.",
+      "camera_movement": "Slow, steady pull-back shot ending in a wide view of the quiet, empty living room.",
+      "dialogue": "فاطمة: الله يرضي عليك وليدي، الله يحفظك من شر الخلق.",
+      "sound_effects": "Gentle clicking of prayer beads, fading emotional cinematic music, quiet wind."
+    }
+  ]
+}
