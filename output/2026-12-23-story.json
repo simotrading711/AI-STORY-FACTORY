@@ -1,0 +1,61 @@
+{
+  "title": "ريح العود",
+  "description": "قصة مؤثرة عن شاب مغربي يجد رسالة قديمة من أبيه الراحل في دكان الحرف التقليدية بالمدينة العتيقة لفاس، مما يعيد ذكريات طفولته وحكمته.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "مهدي",
+      "appearance": "Moroccan man in his late 20s with warm brown eyes, short black curly hair, a neat trimmed beard, and an emotional, nostalgic expression.",
+      "clothing": "Traditional dark blue Moroccan Jellaba over a simple grey linen shirt."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيحل صندوق خشبي قديم وسط دكان مظلم في فضاء المدينة العتيقة بفاس، وكيطيح عينيه على رسالة مطوية.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of a 28-year-old Moroccan man with short curly hair and a trimmed beard, wearing a dark blue Jellaba, opening an old wooden chest in a dimly lit traditional artisan workshop in Fez. Dust motes dancing in a warm sunbeam cutting through the shadows. Photorealistic, emotional close-up, dramatic lighting.",
+      "camera_movement": "Slow push-in zoom on the man's hands revealing the old letter inside the chest.",
+      "dialogue": "بابا... واش باقين شي حوايج ما قريتهمش؟",
+      "sound_effects": "Creaking wooden box opening, soft ambient echoes of the old medina marketplace, gentle wind rustling."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيهز الرسالة وكيقراها بتمعن ودموع الفراق كتلمع في عينيه، متذكر أحضان والده.",
+      "visual_prompt": "Vertical 9:16 cinematic shot, medium close-up of the same Moroccan man holding a yellowed handwritten letter, tears welling up in his brown eyes. The warm golden hour light illuminates his face inside the traditional Moroccan shop with intricate zellige tile background. Highly detailed skin texture, emotional expression.",
+      "camera_movement": "Static camera with slight handheld shake to emphasize emotional tension and intimacy.",
+      "dialogue": "الخدمة بالقلب هي اللي كتعيش، ماشي باليدين بوحدهم.",
+      "sound_effects": "Soft paper rustling, distant call to prayer echoing faintly from a minaret."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "فلاش باك سريع: الأب كيعلم مهدي الصغير كيفاش ينقش على الخشب بحب وصبر.",
+      "visual_prompt": "Cinematic vertical 9:16 flashback scene, warm nostalgic color grading. The same Moroccan man as a child, sitting next to his wise father in the same workshop, carving wood together. Soft golden lighting, cinematic depth of field, photorealistic, emotional memory.",
+      "camera_movement": "Smooth panning shot moving from the father's hands to young Mehdi's focused face.",
+      "dialogue": "كون راجل يا ولدي، والحرفة هي شرفك.",
+      "sound_effects": "Gentle tapping of a chisel on wood, warm nostalgic instrumental background music starting."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيرجع للواقع، كيمسح دمعتو كيبتسم بقوة وعزم، وكيهز أدوات النقش باش يكمل طريق أبيه.",
+      "visual_prompt": "Vertical 9:16 cinematic shot of the Moroccan man in the same dark blue Jellaba standing tall in the workshop, wiping a tear, a determined and proud smile on his face. He firmly grips a traditional wood-carving chisel. Dramatic rim lighting highlighting his determined features.",
+      "camera_movement": "Slow upward tilt from his hands holding the tool up to his confident face.",
+      "dialogue": "غادي نكبر بيها يا الوالد، وعد مني.",
+      "sound_effects": "A sharp, confident breath, uplifting traditional Moroccan string music swelling."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "لقطة واسعة لمهدي خدام بحماس وسط الدكان المضيء بضوء الشمع والنهار، والرسالة محطوطة جنبو كرمز للأمل.",
+      "visual_prompt": "Cinematic wide vertical 9:16 shot of the Moroccan man working passionately on a piece of cedar wood in the illuminated Fez workshop. The old letter rests safely beside him under the warm glow of a traditional brass lantern. Beautiful cinematic composition, message of legacy and hope.",
+      "camera_movement": "Slow pull-back revealing the beautiful artisan workshop and atmospheric lighting.",
+      "dialogue": "الناس كتموت، ولكن الأثر كيبقى حي ديما.",
+      "sound_effects": "Rhythmic wood carving sounds blending into a peaceful, inspiring cinematic fade out."
+    }
+  ]
+}
