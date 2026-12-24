@@ -1,0 +1,66 @@
+{
+  "title": "ريح الوفاء",
+  "description": "قصة مؤثرة عن شاب مغربي يودع أمه العجوز قبل سفره للبحث عن لقمة العيش، وتجسيد لمدى تعلق الأم بولدها عبر ذكريات الطفولة.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "مهدي",
+      "appearance": "A 28-year-old Moroccan man with short black hair, warm brown eyes, a trimmed beard, and a sentimental expression.",
+      "clothing": "A dark green knitted sweater over a white t-shirt and worn-out blue jeans."
+    },
+    {
+      "name": "حليمة",
+      "appearance": "An elderly Moroccan woman in her late 60s with gentle wrinkles, kind eyes, and silver hair peeked under a white traditional scarf.",
+      "clothing": "A traditional maroon Moroccan kaftan with subtle gold embroidery."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "مهدي واقف فدرب قديم فمدينة فاس العتيقة، هاز صاك كبير على كتفو وكيشوف فمه حليمة بدموع فعيونو.",
+      "visual_prompt": "Cinematic vertical shot 9:16, a 28-year-old Moroccan man with short black hair and a trimmed beard, wearing a dark green sweater, standing in an ancient narrow alley of Fez. He holds a large travel duffel bag and looks emotionally at his elderly mother. Golden hour warm sunlight, highly detailed textures, photorealistic, 720p.",
+      "camera_movement": "Slow zoom in on the man's tearful face, shallow depth of field.",
+      "dialogue": "مهدي: \"الوالدة، سمحي لي، ضروري نمشي باش نغير حالتنا.\"",
+      "sound_effects": "Faint distant sounds of the old medina, soft melancholic oud music."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "الأم حليمة كتقرب من ولدها مهدي وكتوضع يدها الدافئة على وجهو بحنان كبير.",
+      "visual_prompt": "Close-up vertical shot 9:16, the elderly Moroccan mother with a white traditional scarf and maroon kaftan gently placing her wrinkled hand on the 28-year-old man's cheek. Emotional and loving expressions. Warm cinematic lighting, realistic skin textures, 720p.",
+      "camera_movement": "Subtle handheld micro-movements to enhance emotional intimacy.",
+      "dialogue": "حليمة: \"الله يرضي عليك وليدي، الباب مفتوح ديما وقلبي معاك فين ما مشيتي.\"",
+      "sound_effects": "Soft sigh, gentle rustle of clothing."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "فلاش باك سريع لمهدي صغير كيجري فدار تقليدية مغربية والام كضحك معاه.",
+      "visual_prompt": "Flashback vertical shot 9:16, a nostalgic, warm-toned memory scene in a traditional Moroccan riad courtyard. The same man as a young boy laughing, with the mother looking at him joyfully. Soft cinematic glow, dreamlike quality, 720p.",
+      "camera_movement": "Smooth pan following the child running, transitioning with a soft blur effect.",
+      "dialogue": "حليمة (صوت داخلي): \"عقلت فاش كنتي صغير وكتجري هنايا؟ ديما راك وليدي الصغير.\"",
+      "sound_effects": "Echoing child laughter, soft wind chimes."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيعانق امه بحرارة وعينيه عامرين بالدموع، عازم على النجاح.",
+      "visual_prompt": "Medium vertical shot 9:16, the 28-year-old Moroccan man in his dark green sweater tightly embracing his elderly mother in her maroon kaftan. Deep emotional moment in the Fez alleyway at sunset. Dramatic lighting, high emotional resonance, 720p.",
+      "camera_movement": "Orbiting slowly around the hugging figures to capture their emotion from all angles.",
+      "dialogue": "مهدي: \"غادي نتفكرك كل نهار يا الوالدة، وغانرجع وأنا رافع راسك.\"",
+      "sound_effects": "Heartbeat sound effect, emotional violin swelling."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "مهدي كيبعد وكيتمشى خارج الدرب وهو كيشوف وراه للمرة الأخيرة، وحليمة كتدعي معاه بصمت.",
+      "visual_prompt": "Wide vertical shot 9:16, the man walking away down the long, historic alley of Fez, carrying his bag into the fading sunset light. The mother stands in the background watching him leave with hands raised in prayer. Cinematic, bittersweet ending, 720p.",
+      "camera_movement": "Static wide shot watching him recede into the distance.",
+      "dialogue": "حليمة: \"الله يفتح ليك أبواب الخير أ وليدي.\"",
+      "sound_effects": "Footsteps echoing on cobblestone, fading oud melody."
+    }
+  ]
+}
