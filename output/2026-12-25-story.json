@@ -1,0 +1,66 @@
+{
+  "title": "ريح العود",
+  "description": "قصة مؤثرة على صانع عود تقليدي مسن في فاس يحاول الحفاظ على حرفته الأخيرة قبل أن يغادر محله للأبد، مضحياً بآخر قطعة عزيزة عليه ليعلم حفيده المعنى الحقيقي للصبر.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "العم البشير",
+      "appearance": "An elderly Moroccan man in his late 60s, with deep wrinkles, kind warm brown eyes, short grey hair, and a neatly trimmed grey beard.",
+      "clothing": "A traditional beige Moroccan jellaba made of coarse wool and a white koutia cap on his head."
+    },
+    {
+      "name": "إلياس",
+      "appearance": "A young Moroccan boy of 12 years old, with sharp dark eyes, curly black hair, and an eager expression.",
+      "clothing": "A simple dark blue cotton shirt over casual trousers."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "العم البشير جالس في دكانه العتيق في مدينة فاس القديمة، ينظر بحزن إلى آخر آلة عود صنعها بيديه، وغبار الخشب يملأ المكان.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of an elderly Moroccan craftsman in a dimly lit traditional workshop in Fes. Warm golden dust motes floating in a sunbeam streaming through a small wooden window. Detailed wood shavings on the workbench, photorealistic, 720p, emotional close-up.",
+      "camera_movement": "Slow cinematic push-in toward the elderly man's emotional face.",
+      "dialogue": "بشير: هاد العود ماشي غير خشب يا ولدي، هاداك روح وعمر ضاع فيه.",
+      "sound_effects": "Faint sound of distant traditional street chatter, birds chirping in the old medina."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "إلياس الحفيد يدخل المحل ويقترب من جده، يضع يده بحنان على كتفه محاولاً مواساته بعدما علم بنية بيع المحل.",
+      "visual_prompt": "Cinematic vertical 9:16 medium shot, the elderly Moroccan craftsman sitting with his young grandson in the cluttered workshop. Warm natural lighting accentuating their facial expressions. Highly detailed textures of aged wood and traditional tools, 720p.",
+      "camera_movement": "Gentle panning shot moving from the grandson's hand to the grandfather's face.",
+      "dialogue": "إلياس: واش بصح غانخليو هاد الدكان يا جدي؟ هنا فين تعلمت منك كلشي.",
+      "sound_effects": "Soft footsteps on old wooden floorboards, gentle rustle of clothes."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "العم البشير يتأمل العود ببطء، ثم يمسك أوتاره ويمرر أصابعه الخشنة عليها كأنه يودع صديقاً قديماً.",
+      "visual_prompt": "Cinematic vertical 9:16 macro close-up shot of weathered hands touching the intricate wooden details of a traditional oud. Warm amber lighting, hyper-realistic wood grain texture, 720p.",
+      "camera_movement": "Very slow tracking shot following the fingers along the oud strings.",
+      "dialogue": "بشير: الزمان كيدور والقدر ماشي ديما بيدينا، ولكن الحرفة عمرها ما تموت إلى بقات في قلبك.",
+      "sound_effects": "A deep, resonant, melancholic single pluck of an oud string echoing softly."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "العم البشير يمد العود بحنان لإلياس، ويوصيه بالحفاظ على الأمانة والتقاليد العريقة.",
+      "visual_prompt": "Cinematic vertical 9:16 medium close-up shot inside the Fes workshop. The grandfather handing over the traditional oud to his grandson. Emotional eye contact between them, illuminated by soft golden hour light, 720p.",
+      "camera_movement": "Subtle handheld camera movement adding raw emotional realism.",
+      "dialogue": "بشير: هاك هاد الأمانة، ورد باللّي ورثناه على جدودنا لا يضيع.",
+      "sound_effects": "Soft wood creaking, a deep intake of breath."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "إلياس يبتسم وسط دموعه ويحمل العود بكل افتخار، بينما ينظر الجد إليه برضا وفخر كبير.",
+      "visual_prompt": "Cinematic vertical 9:16 wide shot of the workshop interior. The young boy holding the oud proudly while the grandfather smiles warmly. Dramatic volumetric lighting, cinematic color grading, 720p emotional climax.",
+      "camera_movement": "Slow upward tilt ending on a wide, inspiring frame.",
+      "dialogue": "إلياس: وِعِدتِك يا جدي، صوته غايبقى حي فقلبي ديما.",
+      "sound_effects": "Gentle, inspiring traditional Moroccan ambient string melody fading out."
+    }
+  ]
+}
