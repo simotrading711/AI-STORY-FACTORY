@@ -1,0 +1,61 @@
+{
+  "title": "ريح الصبر",
+  "description": "قصة مؤثرة عن أم مغربية تنتظر عودة ابنها الوحيد من الغربة، وتتذكر ذكرياته في قديم الزمان بمدينة فاس العتيقة.",
+  "duration_seconds": 50,
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "characters": [
+    {
+      "name": "حليمة",
+      "appearance": "An elderly Moroccan woman in her late 60s with gentle wrinkles, warm brown eyes, and soft grey hair tied neatly in a traditional headscarf.",
+      "clothing": "A traditional handmade beige Moroccan kaftan with subtle gold embroidery over a simple cotton dress, and a white cotton scarf draped over her head."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 10,
+      "scene_description": "حليمة واقفة في سطح دار مغربية تقليدية بفاس، كتشوف بعيد بدموع فعينها وكاتشهق بصمت.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of an elderly Moroccan woman standing on a traditional Fez rooftop at sunset, looking into the distance with teary eyes, soft golden hour lighting, hyper-realistic, 720p",
+      "camera_movement": "Slow cinematic push-in toward the woman's face, focusing on her emotional expression.",
+      "dialogue": "فينك وليدي؟ شحال قدّني نساينك فالغربة...",
+      "sound_effects": "Gentle evening wind blowing, distant call to prayer fading in, soft melancholic oud music."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 10,
+      "scene_description": "حليمة شادة تصويرتها القديمة مع ولدها وهو صغير، كاتمسد عليها بحنان كبير.",
+      "visual_prompt": "Close-up cinematic vertical 9:16 shot of wrinkled hands holding an old faded photograph of a young Moroccan boy, warm indoor lighting from a brass lantern, hyper-realistic texture, 720p",
+      "camera_movement": "Subtle handheld camera effect, gentle pan from the photograph up to her emotional eyes.",
+      "dialogue": "باقي عقل فاش كنتي صغير كاتلعب فالدرب؟ والو ما نسيت حتى حاجة.",
+      "sound_effects": "Soft ticking of an old clock, fabric rustling, quiet sigh."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 10,
+      "scene_description": "حليمة جالسة قدام براد اتاي بالنعناع فوق الطبلة، كاتشوف فالكاس كأنها كاتخيلو حداها.",
+      "visual_prompt": "Medium vertical 9:16 shot of the elderly woman sitting in a traditional Moroccan living room with colorful zellige tiles, pouring Moroccan mint tea from high into a glass, warm ambient light, 720p",
+      "camera_movement": "Slow panning shot moving from the mint tea glass to her hopeful face.",
+      "dialogue": "وجّدت ليك براد اتاي كيما كتعشقو، ولكن البلاصة خاوية بلا بيتك.",
+      "sound_effects": "Sound of hot tea pouring into a glass, bubbling mint tea, gentle sigh."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 10,
+      "scene_description": "الباب ديال الدار كيضرب بالجهد، حليمة كاتهز راسها مخلوعة وفرحانة فالنفس الوقت.",
+      "visual_prompt": "Cinematic vertical 9:16 shot of the wooden traditional Moroccan door from inside the hallway, dust motes dancing in a beam of afternoon light, dramatic tension, 720p",
+      "camera_movement": "Rapid zoom-in on the heavy wooden door as loud knocks echo.",
+      "dialogue": "شكون؟ واش يكون هو؟ يا ربي الحبيب تكون رّبحة!",
+      "sound_effects": "Loud knocking on wood, sudden heartbeat sound effect, echoing footsteps."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 10,
+      "scene_description": "حليمة كتحل الباب وكتشوف ولدها واقف قدامها، كيطيحو بجوج بالبكاء والفرحة.",
+      "visual_prompt": "Emotional cinematic vertical 9:16 shot of an elderly Moroccan woman embracing her son in the doorway, bright warm sunlight flooding the entrance, tears of joy, hyper-realistic, 720p",
+      "camera_movement": "Steadicam orbit around the hugging mother and son, capturing raw emotion.",
+      "dialogue": "الحمد لله وليدي لي جمع شملنا... عمري ما فقدت الامل فيك.",
+      "sound_effects": "Crying of joy, emotional heartfelt orchestral swell, fading wind sounds."
+    }
+  ]
+}
